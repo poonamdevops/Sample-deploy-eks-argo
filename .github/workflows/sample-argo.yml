@@ -100,8 +100,8 @@ jobs:
           docker build -t "$IMAGE_URI" -f App/Dockerfile App
           echo "IMAGE_URI=$IMAGE_URI" >> "$GITHUB_ENV"
           # I have use github.sha as env varaible for tagging image into ecr from this we can find commit id and can see 
-          what is changes in src code in that commit so if we want roll back then by seeing commit tag from ecr and then find 
-          from github and can roll back and also comfrim what are the changes 
+          # what is changes in src code in that commit so if we want roll back then by seeing commit tag from ecr and then find 
+          # from github and can roll back and also comfrim what are the changes 
 
       # ----------------------------------------------------------------
       # 6. Trivy image scan
