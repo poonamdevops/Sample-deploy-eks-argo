@@ -94,6 +94,7 @@ jobs:
       # ----------------------------------------------------------------
       # 5. Build image
       # ----------------------------------------------------------------
+      #Builds
       - name: Build Docker image
         run: |
           IMAGE_URI="${{ steps.ecr-login.outputs.registry }}/${ECR_REPOSITORY}:${{ github.sha }}"
