@@ -1,0 +1,24 @@
+name: Test PROD Approval
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-production:
+    name: Test Production Approval
+    runs-on: ubuntu-latest
+
+    environment: PROD
+
+    steps:
+      - name: Production approval successful
+        run: |
+          echo "=================================="
+          echo "Production approval successful!"
+          echo "Triggered by: ${{ github.actor }}"
+          echo "Branch: ${{ github.ref_name }}"
+          echo "Environment: PROD"
+          echo "=================================="
